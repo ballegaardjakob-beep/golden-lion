@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Golden Lion invitation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section id="intro" class="screen active">
+      <header class="brand">
+        <img src="assets/golden-lion-logo.png" alt="The Golden Lion logo" />
+        <h1>The Golden Lion</h1>
+      </header>
+
+      <div class="hero-card">
+        <p class="eyebrow">Aarhus pub-plan</p>
+        <h2>Skal vi ned på<br><span>Golden Lion?</span></h2>
+        <p class="subtext">En aften med god stemning, kolde drinks og et solidt pub-besøg.</p>
+        <div class="actions">
+          <button id="yesBtn" class="primary">Ja selvfølgelig</button>
+          <button id="noBtn" class="secondary" type="button">Nej tak</button>
+        </div>
+        <p class="catchme">Prøv bare at fange “Nej tak”.</p>
+      </div>
+    </section>
+
+    <section id="planner" class="screen">
+      <header class="brand compact">
+        <img src="assets/golden-lion-logo.png" alt="The Golden Lion logo" />
+        <h1>The Golden Lion</h1>
+      </header>
+
+      <form id="inviteForm" class="form-card">
+        <p class="eyebrow">Til Jakob Ballegaard</p>
+        <h2>Perfekt. Hvornår tager vi afsted?</h2>
+
+        <label>
+          <span>Vælg dato</span>
+          <input type="date" id="date" required />
+        </label>
+
+        <label>
+          <span>Vælg tidspunkt</span>
+          <input type="time" id="time" required />
+        </label>
+
+        <fieldset>
+          <legend>Hvad skal vi have?</legend>
+          <div class="choices">
+            <label class="choice">
+              <input type="radio" name="drink" value="Carlsberg" required />
+              <span class="icon beer">C</span>
+              <strong>Carlsberg</strong>
+            </label>
+            <label class="choice">
+              <input type="radio" name="drink" value="Guinness" />
+              <span class="icon harp">G</span>
+              <strong>Guinness</strong>
+            </label>
+            <label class="choice">
+              <input type="radio" name="drink" value="Jägerbombs" />
+              <span class="icon bomb">J</span>
+              <strong>Jägerbombs</strong>
+            </label>
+            <label class="choice">
+              <input type="radio" name="drink" value="Rom og Cola" />
+              <span class="icon glass">R</span>
+              <strong>Rom og Cola</strong>
+            </label>
+            <label class="choice">
+              <input type="radio" name="drink" value="Dem alle sammen" />
+              <span class="icon all">ALL</span>
+              <strong>Dem alle sammen</strong>
+            </label>
+          </div>
+        </fieldset>
+
+        <label>
+          <span>Besked, valgfrit</span>
+          <textarea id="message" rows="4" placeholder="Skriv evt. en besked..."></textarea>
+        </label>
+
+        <button class="primary full" type="submit">Send til Jakob Ballegaard</button>
+        <p class="mailnote">Svaret sendes til ballegaardjakob@gmail.com via mailprogrammet.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
